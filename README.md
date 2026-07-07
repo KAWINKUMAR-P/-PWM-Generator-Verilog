@@ -67,22 +67,6 @@ A 50 Hz PWM generator implemented in Verilog on the **Digilent Nexys A7-100T FPG
 
 ---
 
-## Repository Structure
-
-```
-PWM-Generator/
-├── src/
-│   └── PWM.v                  # RTL design
-├── sim/
-│   └── tb_PWM.v               # Testbench
-├── constraints/
-│   └── constraints.xdc        # Nexys A7 pin constraints
-├── screenshots/               # Waveform, schematic, reports
-└── README.md
-```
-
----
-
 ## How to Run in Vivado
 
 ### Simulation
